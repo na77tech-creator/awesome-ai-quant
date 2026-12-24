@@ -101,6 +101,8 @@ _CI 每周自动更新 · 最近一次 2026-12-22 · 周增量相对上一次快
 
 **共同洞见**：因子挖掘是搜索问题（巨大表达式空间）× 评估问题（过拟合风险）。LLM Agent 收窄搜索；纪律性评估（walk-forward、样本外）防止自欺。
 
+这套评估纪律最完整的开源实现，见 [QuantDinger](https://github.com/OpenByteInc/QuantDinger)（[量化平台](#量化平台)）的 Factor Lab：点时面板、样本外 IC 保留、Benjamini-Hochberg 错误发现控制、因子生命周期标签、跨因子 IC 相关性、费用感知评分——其 Strategy Evolution 在其上再加 walk-forward、盲态 holdout、PBO、Deflated Sharpe。alphalens-reloaded 评单因子；Factor Lab 跑完整统计全套。
+
 ## 决策模型 × 金融
 
 | 资源 | 提供什么 |

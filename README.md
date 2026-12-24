@@ -107,6 +107,8 @@ LLM agents that mine, evolve, and validate alpha factors.
 
 **The shared insight**: factor mining is a search problem (huge expression space) × evaluation problem (overfitting risk). LLM agents narrow the search; disciplined evaluation (walk-forward, out-of-sample) prevents self-deception. Same as hyperparameter search in ML, but the search space is financial logic.
 
+For the most complete open-source implementation of that evaluation discipline, see the Factor Lab of [QuantDinger](https://github.com/OpenByteInc/QuantDinger) ([Quant Platforms](#quant-platforms)): point-in-time universe panels, out-of-sample IC retention, Benjamini-Hochberg false-discovery control, factor life-cycle labels, cross-factor IC correlation, and cost-aware scoring — with Strategy Evolution adding walk-forward, blind holdout, PBO, and Deflated Sharpe on top. alphalens-reloaded grades single factors; Factor Lab runs the full statistical gauntlet.
+
 ## Decision Models × Finance
 
 Typed questions (Choice/Score/Noul) applied to financial judgments — the question-design layer that trading agents need but haven't systematized.
